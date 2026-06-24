@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Node / Next
+frontend/node_modules/
+frontend/.next/
+frontend/out/
+
+# Backend runtime data
+backend/.venv/
+backend/__pycache__/
+backend/uploads/
+backend/submissions.json
+
+# Secrets / env
+.env
+backend/.env
+backend/secrets/
+
+# OS/editor
+.DS_Store
+.vscode/
